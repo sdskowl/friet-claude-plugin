@@ -8,6 +8,7 @@
     "url": "https://friet.reliablecode.be"
   },
   "homepage": "https://friet.reliablecode.be/en/assistants",
+  "icon": "./.claude-plugin/icon.png",
   "license": "MIT",
   "keywords": [
     "food diary",
