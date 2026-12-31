@@ -1,6 +1,6 @@
 {
-  "name": "friet",
-  "displayName": "friet",
+  "name": "friet-food-diary",
+  "displayName": "friet food diary",
   "version": "1.0.0",
   "description": "Log what you ate in your friet food diary from a conversation: search foods, log and correct meals, and see today's calories.",
   "author": {
