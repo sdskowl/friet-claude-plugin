@@ -1,0 +1,19 @@
+{
+  "name": "friet",
+  "displayName": "friet",
+  "version": "1.0.0",
+  "description": "Log what you ate in your friet food diary from a conversation: search foods, log and correct meals, and see today's calories.",
+  "author": {
+    "name": "Reliable Code",
+    "url": "https://friet.reliablecode.be"
+  },
+  "homepage": "https://friet.reliablecode.be/en/assistants",
+  "license": "MIT",
+  "keywords": [
+    "food diary",
+    "calories",
+    "nutrition",
+    "meals"
+  ],
+  "privacyPolicyUrl": "https://friet.reliablecode.be/en/privacy"
+}

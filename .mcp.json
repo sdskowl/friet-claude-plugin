@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "friet": {
+      "type": "http",
+      "url": "https://frietapi.reliablecode.be/mcp"
+    }
+  }
+}
